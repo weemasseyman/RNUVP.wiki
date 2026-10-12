@@ -7,6 +7,7 @@ Due to this being a side project and having little experience with BrightScript,
 
 ***
 
-
+## Update 12/10/2026
+* I am now at the point where I need to start doing side-projects. I have started looking into making Roku apps.
 ## Update 03/11/2025
 * No further progess has been made, although it is in the schedule to start soon.
